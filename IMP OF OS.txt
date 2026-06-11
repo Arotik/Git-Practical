@@ -1,0 +1,36 @@
+IMP OF OS 
+---1 marks---
+1.what is an operating system
+2.write two function of os.
+3.what is a process
+4.define threads.
+5.what is mutual exclusion.
+6.name one CPU scheduling algorithm.
+7.what is dead lock
+8.what is Victual memory.
+9.name a page rep algorithm.
+10.what is file system.
+11.what is DMA.
+
+5 marks
+1.explain types of os.
+2.diffrent state of process draw its diagram.
+3.describ PCB with diagram.
+4.diif process and thread.
+5.what is multithreading with example.
+6.define raise condition and purpose of schema force.
+7.explain round robin scheduling example.
+8.what is paging.
+9.what is demand paging.
+10.Numerice of FIFO and LRU.
+11.disk scheduling.
+12.basic file operations.
+---redrive---
+13.write the principle of DMA.
+14.Explian FAT File sys.			
+----imp-----
+Consider the following disk request sequence:
+98, 183, 37, 122, 14, 124, 65, 67
+The disk head starts at 53.
+Calculate the total seek time using:
+(a) FCFS (First Come First Serve)
